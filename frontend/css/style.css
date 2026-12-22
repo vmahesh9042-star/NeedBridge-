@@ -1,0 +1,156 @@
+:root {
+    --navy: #102a2a;
+    --green: #147d64;
+    --mint: #e8f5ef;
+    --ink: #172b2b
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink)
+}
+
+.nb-nav {
+    background: var(--navy)
+}
+
+.navbar-brand span {
+    color: #f7c85b
+}
+
+.hero {
+    background: radial-gradient(circle at 85% 20%, #236b58 0, transparent 35%), linear-gradient(120deg, #102a2a, #164b40);
+    color: white;
+    padding: 3.5rem 0 4.5rem
+}
+
+.eyebrow {
+    font-size: .72rem;
+    letter-spacing: .16em;
+    font-weight: 800;
+    color: #f2c75c
+}
+
+.hero-panel {
+    background: #fff;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    color: var(--ink);
+    box-shadow: 0 1rem 3rem #071d1d55
+}
+
+.stat {
+    background: var(--mint);
+    border-radius: .9rem;
+    padding: 1rem;
+    min-height: 105px
+}
+
+.stat strong {
+    display: block;
+    font-size: 1.8rem;
+    color: var(--green)
+}
+
+.stat small {
+    color: #526b63
+}
+
+.feature-card,
+.panel-card,
+.auth-card,
+.stat-card {
+    background: white;
+    border: 1px solid #e4ece8;
+    border-radius: 1rem;
+    padding: 1.35rem;
+    height: 100%;
+    box-shadow: 0 8px 28px #12352a08
+}
+
+.feature-icon {
+    font-size: 2rem;
+    margin-bottom: .7rem
+}
+
+.feature-card p {
+    color: #6b7b75;
+    margin-bottom: 0
+}
+
+.resource-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem
+}
+
+.resource-chips span {
+    background: white;
+    border: 1px solid #dce9e2;
+    border-radius: 2rem;
+    padding: .65rem 1rem;
+    font-weight: 600
+}
+
+.auth-bg,
+.dashboard-bg {
+    background: #f3f7f5;
+    min-height: 100vh
+}
+
+.auth-wrap {
+    max-width: 560px;
+    padding-top: 3rem;
+    padding-bottom: 3rem
+}
+
+.auth-card {
+    padding: 2rem
+}
+
+.auth-card .eyebrow {
+    color: var(--green)
+}
+
+.form-control,
+.form-select {
+    padding: .7rem .8rem;
+    border-color: #d8e3dd
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #62a991;
+    box-shadow: 0 0 0 .2rem #147d6420
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 1.8rem;
+    color: var(--green);
+    margin-top: .35rem
+}
+
+.stat-card small {
+    color: #6c7d75
+}
+
+.panel-card h5 {
+    font-weight: 750;
+    margin-bottom: 1rem
+}
+
+.table thead th {
+    font-size: .78rem;
+    text-transform: uppercase;
+    color: #6b7b75;
+    letter-spacing: .05em
+}
+
+footer {
+    background: #fff
+}

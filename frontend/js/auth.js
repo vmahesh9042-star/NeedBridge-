@@ -1,0 +1,5 @@
+const loginForm = document.querySelector("#loginForm");
+const registerForm = document.querySelector("#registerForm");
+const message = document.querySelector("#message");
+if (loginForm) { loginForm.addEventListener("submit", async e => { e.preventDefault(); const f = new FormData(loginForm); try { const d = await apiFetch("/auth/login/", { method: "POST", body: JSON.stringify({ username: f.get("username"), password: f.get("password") }) }); localStorage.setItem("needbridge_token", d.token); localStorage.setItem("needbridge_user", JSON.stringify(d.user)); location.href = "dashboard.html" } catch (err) { showMessage(message, err.message, "danger") } }) }
+if (registerForm) { registerForm.addEventListener("submit", async e => { e.preventDefault(); const f = new FormData(registerForm); const payload = Object.fromEntries(f.entries()); try { await apiFetch("/auth/register/", { method: "POST", body: JSON.stringify(payload) }); showMessage(message, "Account created. Please login.", "success"); registerForm.reset() } catch (err) { showMessage(message, err.message, "danger") } }) }
